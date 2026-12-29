@@ -252,6 +252,45 @@ table.tbl{width:100%;border-collapse:collapse;font-size:13px}
 .toast{position:fixed;left:50%;transform:translateX(-50%);width:min(760px,calc(100% - 24px));bottom:calc(max(14px,env(safe-area-inset-bottom)) + 60px);z-index:3000;pointer-events:auto;background:var(--ink);color:var(--bg);padding:10px 14px;border-radius:8px;font-size:13px;text-align:center}.toast.bad{background:var(--bad);color:#fff}.toast.err{bottom:calc(max(14px,env(safe-area-inset-bottom)) + 112px);display:flex;align-items:center;gap:10px;justify-content:center;font-weight:600;font-size:14px;box-shadow:0 6px 18px rgba(0,0,0,.25);z-index:3001}.toast.err button{flex:none;background:rgba(255,255,255,.2);color:#fff;border:0;border-radius:6px;width:28px;height:28px;cursor:pointer;font-size:14px}.toast.err[hidden]{display:none}.toast[hidden]{display:none}
 .qa-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:6px 0}.qa{display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 4px;border:1px solid var(--line);border-radius:10px;background:var(--field,#fff);color:inherit;font:600 12px var(--font-body,inherit);cursor:pointer;min-height:56px}.qa b{font-size:18px;line-height:1}.qa:hover{border-color:var(--accent)}.qa.pri{background:var(--accent-soft,#f6e3d2);border-color:var(--accent)}
 #cmdk{position:fixed;inset:0;background:rgba(20,22,24,.45);z-index:9999;display:flex;align-items:flex-start;justify-content:center;padding-top:10vh}#cmdk[hidden]{display:none}#cmdk .box{width:min(560px,92vw);background:var(--paper,#fff);color:var(--ink,#1d2321);border-radius:14px;box-shadow:0 20px 60px rgba(0,0,0,.3);overflow:hidden}#cmdk input{width:100%;border:0;border-bottom:1px solid var(--line,#ddd);padding:14px 16px;font-size:16px;outline:none;background:transparent;color:inherit}#cmdk ul{list-style:none;margin:0;padding:6px;max-height:50vh;overflow:auto}#cmdk li{padding:9px 12px;border-radius:8px;cursor:pointer;display:flex;justify-content:space-between;gap:10px}#cmdk li.on{background:var(--accent-soft,#f6e3d2)}#cmdk li small{color:var(--muted,#6a7470)}
+/* ---- Mijoz sahifasi ---- */
+body.cl-mode{--bg:#ffffff;--surface:#ffffff;--field:#ffffff;--ink:#16211d;--muted:#5d6a65;--line:#dfe5e2;--accent:#1f4d3f;--accent-ink:#ffffff;--accent-soft:#e6eeea;--view:#e9eeec;background:#fff;color:var(--ink);color-scheme:light}
+.cl-mode header.top,.cl-mode .ptabs{display:none!important}
+.cl-mode main.wrap{max-width:none;padding:0;margin:0}
+.cx{display:block;padding-bottom:92px;font:16px/1.45 var(--font-body)}.cx[hidden]{display:none}
+.cx-stage{position:relative;background:linear-gradient(#f3f6f5 0%,#e4eae7 72%,#d6dedb 100%)}.cx-stage[hidden]{display:none}
+.cx-stage .view{height:58vh;height:58svh;min-height:330px}
+.cx-tools{position:absolute;left:12px;right:12px;bottom:12px;display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;pointer-events:none}
+.cx-tools>*{pointer-events:auto}.cx-tg{display:flex;gap:8px}
+.cx-seg{display:flex;background:rgba(255,255,255,.94);border-radius:10px;padding:3px}
+.cx-seg button,.cx-chip,.cx-exit{font:600 14px/1 var(--font-body);color:var(--ink);border:0;background:none;padding:11px 12px;border-radius:8px;cursor:pointer;min-height:38px}
+.cx-seg button.on{background:var(--ink);color:#fff}
+.cx-chip,.cx-exit{background:rgba(255,255,255,.94);border-radius:10px;min-height:44px}.cx-chip.on{background:var(--ink);color:#fff}
+.cx-exit{position:absolute;left:12px;top:12px;z-index:2}.cx-exit[hidden]{display:none}
+.cx-top{position:absolute;left:0;right:0;top:12px;display:flex;justify-content:center;pointer-events:none}.cx-top>*{pointer-events:auto}.cx-tools{justify-content:center!important}.cx-exit:not([hidden])~.cx-top{top:64px}
+.cx button:focus-visible,.cx a:focus-visible,.cx summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.cx-side{padding:22px 18px 8px;max-width:640px;margin:0 auto}
+.cx-head h1{font:600 38px/1.02 var(--font-display);margin:0;letter-spacing:0;text-transform:none;overflow-wrap:anywhere}
+.cx-head p{margin:6px 0 0;color:var(--muted)}
+.cx-facts{margin:0}
+.cx-facts div{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid var(--line)}
+.cx-facts dt{color:var(--muted)}.cx-facts dd{margin:0;font-weight:600;text-align:right;display:flex;gap:8px;align-items:center}
+.cx-facts i{width:20px;height:20px;border-radius:50%;border:1px solid rgba(0,0,0,.14);flex:none}
+.cx-h{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin:30px 0 12px}.cx-h h2{font:600 25px/1.1 var(--font-display);margin:0;letter-spacing:0;text-transform:none}
+.cx-link{border:0;background:none;color:var(--accent);font:600 15px var(--font-body);padding:8px 0;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.cx .cs-row{display:flex;overflow-x:auto;gap:12px;margin:0 -18px;padding:5px 18px 10px;scroll-snap-type:x proximity;scroll-padding-left:18px;scrollbar-width:none}.cx .cs-row::-webkit-scrollbar{display:none}
+.cx .cs-b{flex:0 0 118px;padding:0;border:0;gap:8px;scroll-snap-align:start;background:none;border-radius:12px;justify-content:flex-start}
+.cx .cs-p{border-radius:12px;border:1px solid rgba(0,0,0,.12)}.cx .cs-p i{height:44px}.cx .cs-p i:nth-child(2){height:9px}
+.cx .cs-b small{font-size:14px;line-height:1.25;text-align:left}.cx .cs-b.on .cs-p{outline:3px solid var(--accent);outline-offset:2px}.cx .cs-b.on small{font-weight:600}.cx .cs-b:hover:not(:focus-visible){outline:0}
+.cx .fst-row{gap:10px;margin:0}.cx .fst-b{padding:12px 4px 10px;border-radius:12px;gap:8px}.cx .fst-b small{font-size:13px}.cx .fst-b.on{outline:3px solid var(--accent);outline-offset:-1px;font-weight:600}
+.cx details{margin-top:28px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.cx summary{cursor:pointer;padding:16px 0;font-weight:600;font-size:17px;list-style:none;display:flex;justify-content:space-between}.cx summary::-webkit-details-marker{display:none}.cx summary:after{content:'+';font-size:24px;line-height:1;color:var(--muted)}.cx details[open] summary:after{content:'–'}
+.cx .clc-tabs{display:flex;overflow-x:auto;margin:0 -18px 12px;padding:4px 18px;gap:8px;scrollbar-width:none}.cx .clc-tabs::-webkit-scrollbar{display:none}.cx .clc-tab{flex:none;padding:8px 14px 8px 8px;border-radius:12px}.cx .clc-tab.on{outline:3px solid var(--accent);outline-offset:-2px;background:#fff}
+.cx .clc-h{font:600 15px var(--font-body);letter-spacing:0;text-transform:none;color:var(--muted);margin:16px 0 8px}
+.cx-foot{margin:34px 0 0;padding:0 0 12px;color:var(--muted);font-size:15px}.cx-foot b{display:block;font:600 23px/1.2 var(--font-display);color:var(--ink);margin-bottom:6px}.cx-foot a{color:var(--ink);font:600 17px var(--font-body)}.cx-foot p{margin:12px 0 0}
+.cx-bar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:flex;gap:8px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid var(--line)}.cx-bar:empty{display:none}
+.cx-bar a,.cx-bar button{flex:none;display:flex;align-items:center;justify-content:center;min-height:52px;padding:0 15px;border-radius:12px;font:600 16px/1.15 var(--font-body);text-decoration:none;text-align:center;border:1px solid var(--line);color:var(--ink);background:#fff;cursor:pointer}
+.cx-bar .main{flex:1;background:var(--accent);border-color:var(--accent);color:#fff}
+@media (min-width:900px){.cx{display:grid;grid-template-columns:minmax(0,1fr) 430px;grid-template-rows:auto minmax(0,1fr) auto;height:100vh;padding:0;gap:0}.cx .cl-old{grid-column:1/-1;grid-row:1}.cx-stage{grid-column:1;grid-row:2/4;min-height:0}.cx-stage .view{height:100%}.cx-side{grid-column:2;grid-row:2;overflow-y:auto;padding:30px 28px;margin:0;max-width:none}.cx .cs-row{flex-wrap:wrap;margin:0;padding:5px 0}.cx .cs-b{flex:0 0 calc(25% - 9px)}.cx .cs-p i{height:34px}.cx .cs-b small{font-size:13px}.cx .clc-tabs{flex-wrap:wrap;margin:0 0 12px;padding:4px 0}.cx-bar{position:static;grid-column:2;grid-row:3}}
 </style>
 
 <header class="top">
@@ -665,23 +704,22 @@ table.tbl{width:100%;border-collapse:collapse;font-size:13px}
 </section>
 
 <!-- MIJOZ -->
-<section id="p-client" hidden class="stack">
-  <div class="panel">
-    <div class="sec-h"><h2 id="cl-title">Loyiha</h2><button class="btn sm" id="cl-exit" hidden>Muharrirga qaytish</button></div>
-    <div class="hint" id="cl-sub"></div>
-    <div class="cl-old" id="cl-old" hidden><b>⚠ Loyiha to'liq ko'rinmayapti.</b> Sahifaning eski nusxasi ochilgan. <button class="btn sm pri" type="button" onclick="try{location.replace(location.pathname+'?r='+Date.now()+location.hash)}catch(e){location.reload()}">↻ Sahifani yangilash</button><span class="hint" style="display:block;margin-top:4px">Telegram ichida bo'lsangiz: «⋮» → «Brauzerda ochish». Baribir chiqmasa, loyiha egasiga xabar bering.</span></div><div class="cl-ad" id="cl-ad"></div>
+<section id="p-client" hidden class="stack cx">
+  <div class="cl-old" id="cl-old" hidden><b>Loyiha to'liq ko'rinmayapti.</b> Sahifaning eski nusxasi ochilgan. <button class="btn sm pri" type="button" onclick="try{location.replace(location.pathname+'?r='+Date.now()+location.hash)}catch(e){location.reload()}">Sahifani yangilash</button><span class="hint" style="display:block;margin-top:4px">Telegram ichida bo'lsangiz: «⋮» → «Brauzerda ochish». Baribir chiqmasa, loyiha egasiga xabar bering.</span></div>
+  <div class="cx-stage">
+    <div class="view" id="cview" aria-label="Oshxonaning 3D ko'rinishi"></div>
+    <button class="cx-exit" type="button" id="cl-exit" hidden>← Muharrirga qaytish</button>
+    <div id="ccap" hidden></div>
+    <div class="cx-top"><div class="cx-seg" id="cx-cams"></div></div>
+    <div class="cx-tools"><div class="cx-tg"><button type="button" class="cx-chip" id="cx-doors" aria-pressed="false">Eshiklarni ochish</button><button type="button" class="cx-chip" id="cx-dims" aria-pressed="false">O'lchamlar</button></div></div>
   </div>
-  <div class="view-wrap">
-    <div class="view" id="cview" aria-label="Xonaning 3D ko'rinishi"></div>
-    <div class="view-tools">
-      <button class="btn sm" data-ccam="front">Old</button>
-      <button class="btn sm" data-ccam="iso">Burchak</button>
-      <button class="btn sm" data-ccam="top">Tepadan</button>
-    </div>
-    <div class="view-cap" id="ccap"></div>
-    <div class="vbar vm"></div>
+  <div class="cx-side">
+    <div class="cx-head"><h1 id="cl-title">Loyiha</h1><p id="cl-sub"></p></div>
+    <div id="cl-colors"></div>
+    <dl class="cx-facts" id="cx-facts"></dl>
+    <div class="cx-foot" id="cl-ad"></div>
   </div>
-  <div class="panel" id="cl-colors"></div>
+  <div class="cx-bar" id="cx-bar"></div>
   <div class="panel plan" style="display:none">
     <div class="sec-h"><h2>Reja (tepadan)</h2><span class="hint">Blokni bossangiz, tanlanadi</span></div>
     <div id="cplan"></div>
@@ -2557,7 +2595,7 @@ function fstCur(L){var v=null,mix=false;L.forEach(function(it){var k=it.m.fst||'
 function fstHTML(L,ctx){var c=fstCur(L);return '<div class="fst-row">'+FST.map(function(f){return '<button type="button" class="fst-b'+(c===f[0]?' on':'')+'" data-fst="'+f[0]+'" data-fstx="'+ctx+'"><svg viewBox="0 0 30 40" width="24" height="32" aria-hidden="true"><rect x="1" y="1" width="28" height="38" fill="none" stroke="currentColor" stroke-width="1.6"/>'+(f[0]==='sh'?'<rect x="7" y="7" width="16" height="26" fill="none" stroke="currentColor" stroke-width="1.2"/>':f[0]==='yr'?'<rect x="3.6" y="3.6" width="22.8" height="32.8" fill="none" stroke="currentColor" stroke-width="1"/>':f[0]==='ch'?'<path d="M6 1V39M10.5 1V39M15 1V39M19.5 1V39M24 1V39" stroke="currentColor" stroke-width="1"/>':'')+'</svg><small>'+f[1]+'</small></button>'}).join('')+'</div>'}
 function fstCabs(){return S.project.filter(function(it){return (TYPES[it.m.type]||{}).cls==='cab'})}
 document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('[data-fst]');if(!b)return;var k=b.dataset.fst,x=b.dataset.fstx;
-  if(x==='cl'){S.clFst=k;fstPut(fstCabs(),k);$('#cl-colors').innerHTML=clColorsHTML();rebuildClient(false);return}
+  if(x==='cl'){S.clFst=k;fstPut(fstCabs(),k);clPaint();rebuildClient(false);return}
   var L=x==='sel'?rmGroup().filter(function(it){return (TYPES[it.m.type]||{}).cls==='cab'}):fstCabs();if(!L.length){toast('Avval blok qo\'ying',true);return}kpSnap();fstPut(L,k);save();DZ.forceSide=true;ocRefresh();toast(L.length+' ta blok fasadi: '+fstName(k)+' (Ctrl+Z — qaytarish)')});
 /* ---- Tayyor rang to'plamlari ---- */
 var CSETS=[['Sut va dub',{pastki:'w:#b88a55',penal:'#efe8d8',yuqori:'#efe8d8',antresol:'#efe8d8',stol:'m:#efe6d6',devor:'#f6f6f3'}],
@@ -2568,9 +2606,10 @@ var CSETS=[['Sut va dub',{pastki:'w:#b88a55',penal:'#efe8d8',yuqori:'#efe8d8',an
   ['Kapuchino',{pastki:'#a88b6c',penal:'#a88b6c',yuqori:'#efe8d8',antresol:'#efe8d8',stol:'m:#efe6d6',devor:'#efe7d6'}],
   ['Yong\'oq va bej',{pastki:'w:#7a5434',penal:'w:#7a5434',yuqori:'#d9c7a7',antresol:'#d9c7a7',stol:'#e8e6e1',devor:'#efe7d6'}],
   ['Kulrang ikki ton',{pastki:'#9a9ea2',penal:'#9a9ea2',yuqori:'#f5f5f2',antresol:'#f5f5f2',stol:'#8e9296',devor:'#f6f6f3'}]];
-function csHTML(own){return '<div class="clc-h">Tayyor to\'plamlar</div><div class="cs-row">'+CSETS.map(function(c,i){var o=c[1];return '<button type="button" class="cs-b" data-cset="'+i+'" data-csx="'+(own?'o':'c')+'"><span class="cs-p"><i style="'+clSw(o.yuqori)+'"></i><i style="'+clSw(o.stol)+'"></i><i style="'+clSw(o.pastki)+'"></i></span><small>'+esc(c[0])+'</small></button>'}).join('')+'</div><div class="clc-h">Fasad turi — hamma bloklarga</div>'+fstHTML(fstCabs(),own?'all':'cl')}
+function csHTML(own){return '<div class="clc-h">Tayyor to\'plamlar</div>'+csRow(own)+'<div class="clc-h">Fasad turi — hamma bloklarga</div>'+fstHTML(fstCabs(),own?'all':'cl')}
+function csRow(own){return '<div class="cs-row">'+CSETS.map(function(c,i){var o=c[1];return '<button type="button" class="cs-b'+(!own&&S.clSet===i?' on':'')+'" data-cset="'+i+'" data-csx="'+(own?'o':'c')+'"><span class="cs-p"><i style="'+clSw(o.yuqori)+'"></i><i style="'+clSw(o.stol)+'"></i><i style="'+clSw(o.pastki)+'"></i></span><small>'+esc(c[0])+'</small></button>'}).join('')+'</div>'}
 function csPut(own,i){var c=CSETS[i];if(!c)return;var K=own?(S.ocPick=S.ocPick||{}):(S.clPick=S.clPick||{});Object.keys(c[1]).forEach(function(g){var col=c[1][g];if(g==='devor'){S.room.wallC=col;K[g]=col;return}var L=clItems(g);if(!L.length)return;K[g]=col;L.forEach(function(it){if(g==='stol'){it.m.cfS=col;return}if(own)fcPut(it,null,col);else{it.m.cfF=col;delete it.m.cfP;(it.m.panels||[]).forEach(function(p){delete p.cf})}})})}
-document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('[data-cset]');if(!b)return;var i=+b.dataset.cset;if(b.dataset.csx==='o'){if(!S.project.length){toast('Avval blok qo\'ying',true);return}kpSnap();csPut(true,i);save();DZ.forceSide=true;ocRefresh();toast('«'+CSETS[i][0]+'» to\'plami qo\'yildi (Ctrl+Z — qaytarish)')}else{csPut(false,i);$('#cl-colors').innerHTML=clColorsHTML();rebuildClient(false)}});
+document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('[data-cset]');if(!b)return;var i=+b.dataset.cset;if(b.dataset.csx==='o'){if(!S.project.length){toast('Avval blok qo\'ying',true);return}kpSnap();csPut(true,i);save();DZ.forceSide=true;ocRefresh();toast('«'+CSETS[i][0]+'» to\'plami qo\'yildi (Ctrl+Z — qaytarish)')}else{csPut(false,i);S.clSet=i;clPaint();rebuildClient(false)}});
 function colorsFor(m){
   var sm=M(m.surfMat),TX=function(x){return x&&x.color?(x.img?'i:'+x.color+'@'+x.id:((x.tex?x.tex+':':'')+x.color)):null};
   return {b:m.cfB||TX(M(m.korpus))||(TYPES[m.type].custom?(m.color||'#c9b48a'):'#cdb892'),f:m.cfF||TX(M(m.front))||'#eceae3',k:(M(m.back)||{}).color||'#f3f2ee',m:'#8c969b',a:m.cfA||'#e4e7e9',w:'#d8d2c6',g:'#2c3135',s:m.cfS||TX(sm)||'#4d5258',t:m.cfS||TX(sm)||'#a9c7cf',
@@ -2607,7 +2646,7 @@ function buildGroup(m,mode,sel,V,holes){
     par.add(mesh);if(b.pid&&V&&V.tagPid)mesh.userData.pid='p:'+b.pid;
     if((b.k==='s'||b.k==='t')&&!wire&&!glass&&luxOn('marble')&&!m.cfS){try{var mdx=Math.max(b.x1-b.x0,b.y1-b.y0,b.z1-b.z0),mm2=mesh.material.clone();mm2.color=new THREE.Color('#ffffff');mm2.map=marbleTex(Math.max(1,mdx/1300),1);if(HQ){mm2.roughness=0.16;mm2.envMapIntensity=0.8}mm2.needsUpdate=true;mesh.material=mm2}catch(_e){}}
     if(HQ&&!glass&&!wire&&b.k!=='gl'){mesh.castShadow=true;mesh.receiveShadow=true}
-    if((wire&&b.k==='p')||(!HW[b.k]&&b.k!=='gl'&&(!HQ||glass||sel||wire))){var ln=new THREE.LineSegments(new THREE.EdgesGeometry(geo),b.k==='p'?edgeP:wire?edgeW:edge);ln.position.copy(mesh.position);ln.rotation.copy(mesh.rotation);par.add(ln)}
+    if((wire&&b.k==='p')||(!HW[b.k]&&b.k!=='gl'&&(!HQ||glass||sel||wire||(S.client&&b.k==='f'&&!b._f)))){var ln=new THREE.LineSegments(new THREE.EdgesGeometry(geo),b.k==='p'?edgeP:wire?edgeW:HQ&&S.client&&!glass?fstLn:edge);ln.position.copy(mesh.position);ln.rotation.copy(mesh.rotation);par.add(ln)}
   }
   function addCyl(c,par,ox,oz){
     var geo=new THREE.CylinderGeometry(c.r*s,c.r*s,c.len*s,16),mesh=new THREE.Mesh(geo,mat(c.k||'m'));
@@ -2732,6 +2771,7 @@ var HQB=0.85;try{var _hb=parseFloat(localStorage.getItem('mebel-hqb'));if(_hb>=0
 function hqLight(V){if(!V||!V.r)return;var k=HQ?HQB:1;
   try{if(HQ){V.r.toneMapping=THREE.ACESFilmicToneMapping;V.r.toneMappingExposure=0.95*k}else{V.r.toneMapping=THREE.NoToneMapping;V.r.toneMappingExposure=1}}catch(e){}
   V.amb.intensity=HQ?0.36*k:0.78;V.d1.intensity=HQ?0.62*k:0.55;V.d2.intensity=HQ?0.12*k:0.22;V.dirty=true;
+  if(HQ&&V===CV&&S.client){/* mijozga: rang asliga yaqin, oq — oq */try{V.r.toneMapping=THREE.LinearToneMapping;V.r.toneMappingExposure=1}catch(e){}V.amb.intensity=0.6;V.d1.intensity=0.37;V.d2.intensity=0.16}
   try{V.scene.traverse(function(o){var ms=o.material?(Array.isArray(o.material)?o.material:[o.material]):[];ms.forEach(function(mm){mm.needsUpdate=true})})}catch(e){}}
 function setHQ(V){
   if(!V||!V.r)return;if(V.hq===HQ){hqLight(V);return}V.hq=HQ;
@@ -2751,12 +2791,12 @@ function grainTex(){
   GRAIN=new THREE.CanvasTexture(cv);GRAIN.wrapS=GRAIN.wrapT=THREE.RepeatWrapping;return GRAIN;
 }
 var PBR={b:[0.72,0,1],f:[0.38,0,0],k:[0.9,0,0],m:[0.3,0.85,0],a:[0.32,0.6,0],g:[0.12,0.25,0],s:[0.35,0.05,0],t:[0.25,0,0],h:[0.35,0.7,0],c:[0.32,0.85,0],cz:[0.22,0.92,0],ce:[0.28,0.88,0],dw:[0.8,0,0],p:[0.45,0.1,0],x:[0.6,0,1],al:[0.35,0.75,0],gl:[0.05,0,0],mr:[0.06,0.9,0],alq:[0.35,0.75,0],alk:[0.3,0.8,0],alo:[0.3,0.8,0],alw:[0.4,0.3,0],hm:[0.12,0.95,0],hk:[0.5,0.4,0],hg:[0.22,0.9,0]};
-function wallVis(V){var c=V.cam.position;(V.walls||[]).forEach(function(w){w.g.visible=(c.x-w.px)*w.nx+(c.z-w.pz)*w.nz>0})}
+function wallVis(V){if(V===CV&&S.client)clHide(V);var c=V.cam.position;(V.walls||[]).forEach(function(w){w.g.visible=(c.x-w.px)*w.nx+(c.z-w.pz)*w.nz>0})}
 function wallPos(R,wall,x,z){return {A:[x,z],B:[R.W-z,x],C:[R.W-x,R.L-z],D:[z,R.L-x]}[wall]}
 function roomShell(root,R,s,V){
   V.walls=[];
   var tx=floorTex(R.floorT),per=(FLOORS[R.floorT]||FLOORS.laminat)[3]==='plank'?1600:1200;tx.repeat.set(R.W/per,R.L/per);
-  var floor=new THREE.Mesh(new THREE.PlaneGeometry(R.W*s,R.L*s),HQ?new THREE.MeshStandardMaterial({map:tx,roughness:(FLOORS[R.floorT]||FLOORS.laminat)[3]==='marble'?0.12:(FLOORS[R.floorT]||FLOORS.laminat)[3]==='tile'?0.3:0.55,metalness:0,envMapIntensity:0.5}):new THREE.MeshLambertMaterial({map:tx}));floor.receiveShadow=HQ;
+  var floor=new THREE.Mesh(new THREE.PlaneGeometry(R.W*s,R.L*s),HQ?new THREE.MeshStandardMaterial({map:tx,roughness:(FLOORS[R.floorT]||FLOORS.laminat)[3]==='marble'?0.12:(FLOORS[R.floorT]||FLOORS.laminat)[3]==='tile'?0.3:0.55,metalness:0,envMapIntensity:0.5}):new THREE.MeshLambertMaterial({map:tx}));floor.receiveShadow=HQ;if(HQ&&S.client)floor.material.color=new THREE.Color(0xb0b0b0);
   floor.rotation.x=-Math.PI/2;floor.position.set(R.W*s/2,-0.002,R.L*s/2);root.add(floor);
   var wc=new THREE.Color(R.wallC||'#ece7df'),wm=HQ?new THREE.MeshStandardMaterial({color:wc,roughness:0.95,metalness:0,envMapIntensity:0.35}):new THREE.MeshLambertMaterial({color:wc}),
       wl=new THREE.LineBasicMaterial({color:0x56635e,transparent:true,opacity:0.5}),ops=R.openings||[];
@@ -2769,7 +2809,7 @@ function roomShell(root,R,s,V){
       var hp=new THREE.Path();hp.moveTo(x0*s,y0*s);hp.lineTo(x0*s,y1*s);hp.lineTo(x1*s,y1*s);hp.lineTo(x1*s,y0*s);hp.lineTo(x0*s,y0*s);sh.holes.push(hp);
       openingMesh(g,q,x0,x1,y0,y1,s);
     });
-    var geo=new THREE.ShapeGeometry(sh),wmesh=new THREE.Mesh(geo,wm);wmesh.receiveShadow=HQ;g.add(wmesh);
+    wm.polygonOffset=true;wm.polygonOffsetFactor=1;wm.polygonOffsetUnits=60;var geo=new THREE.ShapeGeometry(sh),wmesh=new THREE.Mesh(geo,wm);wmesh.receiveShadow=HQ;g.add(wmesh);
     if(!HQ){var ln=new THREE.LineSegments(new THREE.EdgesGeometry(geo),wl);g.add(ln)}
     var sk=new THREE.Mesh(new THREE.BoxGeometry(len*s,0.06,0.012),new THREE.MeshLambertMaterial({color:wc.clone().multiplyScalar(0.82)}));sk.position.set(len*s/2,0.03,0.006);g.add(sk);
   });
@@ -6728,7 +6768,7 @@ $('#pj-pdf').addEventListener('click',async function(){
     msg.textContent=imgs.length?'PDF tayyor. Telegramda mijozga yuboring.':"PDF tayyor, lekin 3D rasmlar olinmadi (qurilma WebGL ni qo'llamadi). Bloklar va materiallar ro'yxati bor.";
   }catch(e){msg.textContent=(e&&e.code==='declined')?'Bekor qilindi.':'PDF saqlanmadi: '+((e&&e.message)||e)}
 });
-if(window.__TEST){window.__pdf={buildPdf:buildPdf};window.__dbg={cv:function(){return CV},fstPut:fstPut,csPut:csPut,enterClient:enterClient,sharePayload:sharePayload,curRecord:curRecord,rebuildRoom:rebuildRoom,setTab:setTab,dupIn:dupIn,ghostIn:ghostIn,ghostFix:ghostFix,openProject:openProject,PJ:PJ,hgGap:hgGap,dzSplit:dzSplit,bkSplit:bkSplit,bkBig:bkBig,dzHdfAct:dzHdfAct,dtList:dtList,rowMig:rowMig,afFront:afFront,dnMig:dnMig,dnMsg:dnMsg,bzP:bzPanels,krFree:krFree,hpAll:hpAll,hpSecs:hpSecs,hpMig:hpMig,holeParts:holeParts,dzPanelBlock:dzPanelBlock,cbApply:cbApply,dzMirrorItem:typeof dzMirrorItem==='function'?dzMirrorItem:null,golaInfo:golaInfo,golaBoxGap:golaBoxGap,golaBoxFix:golaBoxFix,golaStack:golaStack,fcList:fcList,fcMode:fcMode,kpPoly:kpPoly,ktSide:ktSide,ktNear:ktNear,ktWrap:ktWrap,setKpOp:function(k){kpOp=k},drwFit:drwFit,drwGaps:drwGaps,drwMig:drwMig,dzMergePair:dzMergePair,dsGo:dsGo,dsLines:dsLines,mkOvenPenal:mkOvenPenal,dzRoomItems:dzRoomItems,dzOppHid:dzOppHid,shSecs:shSecs,shSet:shSet,dzDrwRe:dzDrwRe,kpKr:kpKr,krOpen:krOpen,drwNL:drwNL,kpOpAct:kpOpAct,frIn:frIn,frMig:frMig,ocDrop:ocDrop,dzDup:dzDup,dzGet:dzGet,dzDistribute:dzDistribute,dzGuideAdd:dzGuideAdd,dzGuideOff:dzGuideOff,kpDoUndo:kpDoUndo,kpSnap:kpSnap,kpChanged:kpChanged,dzRoomClamp:dzRoomClamp,chkOpen:chkOpen,afApply:afApply,afTarget:afTarget,afFront:afFront,afRowItems:afRowItems,dzRoomEdit:dzRoomEdit,dzRoomCommit:dzRoomCommit,dzMergeSel:dzMergeSel,ofNb:ofNb,ofFront:ofFront,golaPanel:golaPanel,colorsFor:colorsFor,TYPES:TYPES,hdlHas:hdlHas,kpBox:kpBox,calc:calc,newCur:newCur,ensureRefs:ensureRefs,mkBar2:mkBar2,bsSet:bsSet,dzOpen:dzOpen,hhSelRow:hhSelRow,hhApply:hhApply,rmGroup:rmGroup,dzRender:dzRender,dzGSync:dzGSync,hsPut:hsPut,hsList:hsList,clActHTML:clActHTML,akPlan:akPlan,akGo:akGo,chkRun:chkRun,secSplit:secSplit,secCuts:secCuts,DZ:DZ,ofMake:ofMake,ofSample:ofSample,OFV:OFV,blockToPanels:blockToPanels,mig168:mig168,ctAlign:ctAlign,mig167:mig167,mkHobDW:mkHobDW,kpOvenMwIn:kpOvenMwIn,kpFridgeIn:kpFridgeIn,asmHTML:asmHTML,hdlX:hdlX,boxes3d:boxes3d,calc:calc,sexLabels:sexLabels,sexBook:sexBook,sexLabelDoc:sexLabelDoc,qrMake:qrMake,obstCuts:obstCuts,toast:toast,luxItem:luxItem,luxScene:luxScene,bazisScript:bazisScript,encodeShare:encodeShare,decodeShare:decodeShare,sharePayload:sharePayload,enterClient:enterClient,counterHoles:counterHoles,rectOf:rectOf,rmFixItem:rmFixItem,rmResolve:rmResolve,rmSpanOf:rmSpanOf,dWork:dWork,applyWork:applyWork,dzRoomItems:dzRoomItems,boxes3d:boxes3d,calc:calc,newCur:newCur,S:S,DZ:DZ,packSheets:packSheets,bzPanels:bzPanels,blockToPanels:blockToPanels,kpOpenings:kpOpenings}}
+if(window.__TEST){window.__pdf={buildPdf:buildPdf};window.__dbg={encodeShare:typeof encodeShare==='function'?encodeShare:null,cv:function(){return CV},fstPut:fstPut,csPut:csPut,enterClient:enterClient,sharePayload:sharePayload,curRecord:curRecord,rebuildRoom:rebuildRoom,setTab:setTab,dupIn:dupIn,ghostIn:ghostIn,ghostFix:ghostFix,openProject:openProject,PJ:PJ,hgGap:hgGap,dzSplit:dzSplit,bkSplit:bkSplit,bkBig:bkBig,dzHdfAct:dzHdfAct,dtList:dtList,rowMig:rowMig,afFront:afFront,dnMig:dnMig,dnMsg:dnMsg,bzP:bzPanels,krFree:krFree,hpAll:hpAll,hpSecs:hpSecs,hpMig:hpMig,holeParts:holeParts,dzPanelBlock:dzPanelBlock,cbApply:cbApply,dzMirrorItem:typeof dzMirrorItem==='function'?dzMirrorItem:null,golaInfo:golaInfo,golaBoxGap:golaBoxGap,golaBoxFix:golaBoxFix,golaStack:golaStack,fcList:fcList,fcMode:fcMode,kpPoly:kpPoly,ktSide:ktSide,ktNear:ktNear,ktWrap:ktWrap,setKpOp:function(k){kpOp=k},drwFit:drwFit,drwGaps:drwGaps,drwMig:drwMig,dzMergePair:dzMergePair,dsGo:dsGo,dsLines:dsLines,mkOvenPenal:mkOvenPenal,dzRoomItems:dzRoomItems,dzOppHid:dzOppHid,shSecs:shSecs,shSet:shSet,dzDrwRe:dzDrwRe,kpKr:kpKr,krOpen:krOpen,drwNL:drwNL,kpOpAct:kpOpAct,frIn:frIn,frMig:frMig,ocDrop:ocDrop,dzDup:dzDup,dzGet:dzGet,dzDistribute:dzDistribute,dzGuideAdd:dzGuideAdd,dzGuideOff:dzGuideOff,kpDoUndo:kpDoUndo,kpSnap:kpSnap,kpChanged:kpChanged,dzRoomClamp:dzRoomClamp,chkOpen:chkOpen,afApply:afApply,afTarget:afTarget,afFront:afFront,afRowItems:afRowItems,dzRoomEdit:dzRoomEdit,dzRoomCommit:dzRoomCommit,dzMergeSel:dzMergeSel,ofNb:ofNb,ofFront:ofFront,golaPanel:golaPanel,colorsFor:colorsFor,TYPES:TYPES,hdlHas:hdlHas,kpBox:kpBox,calc:calc,newCur:newCur,ensureRefs:ensureRefs,mkBar2:mkBar2,bsSet:bsSet,dzOpen:dzOpen,hhSelRow:hhSelRow,hhApply:hhApply,rmGroup:rmGroup,dzRender:dzRender,dzGSync:dzGSync,hsPut:hsPut,hsList:hsList,clActHTML:clActHTML,akPlan:akPlan,akGo:akGo,chkRun:chkRun,secSplit:secSplit,secCuts:secCuts,DZ:DZ,ofMake:ofMake,ofSample:ofSample,OFV:OFV,blockToPanels:blockToPanels,mig168:mig168,ctAlign:ctAlign,mig167:mig167,mkHobDW:mkHobDW,kpOvenMwIn:kpOvenMwIn,kpFridgeIn:kpFridgeIn,asmHTML:asmHTML,hdlX:hdlX,boxes3d:boxes3d,calc:calc,sexLabels:sexLabels,sexBook:sexBook,sexLabelDoc:sexLabelDoc,qrMake:qrMake,obstCuts:obstCuts,toast:toast,luxItem:luxItem,luxScene:luxScene,bazisScript:bazisScript,encodeShare:encodeShare,decodeShare:decodeShare,sharePayload:sharePayload,enterClient:enterClient,counterHoles:counterHoles,rectOf:rectOf,rmFixItem:rmFixItem,rmResolve:rmResolve,rmSpanOf:rmSpanOf,dWork:dWork,applyWork:applyWork,dzRoomItems:dzRoomItems,boxes3d:boxes3d,calc:calc,newCur:newCur,S:S,DZ:DZ,packSheets:packSheets,bzPanels:bzPanels,blockToPanels:blockToPanels,kpOpenings:kpOpenings}}
 $('#pj-view').addEventListener('click',function(){if(lastShare)enterClient(lastShare,true)});
 
 /* ---------- Mijoz ko'rinishi ---------- */
@@ -6736,7 +6776,7 @@ var OWNER_BAK=null;
 function enterClient(d,fromOwner){
   if(fromOwner)OWNER_BAK={mats:S.mats,room:S.room,project:S.project,pipes:S.pipes,pname:S.pname,showDims:S.showDims,selected:S.selected,tab:S.tab};
   S.client=true;S.clBak=null;S.clPick={};S.clFst=null;d=shareUnpack(JSON.parse(JSON.stringify(d)));S.clAd=d.ad||null;S.mats=d.m||[];S.room=Object.assign({W:3400,L:2800,H:2700,pipeGap:0,wallC:'#ece7df',floorT:'laminat',ceilC:'#f6f6f3',ceil:false,openings:[]},d.r);
-  S.project=(d.i||[]).filter(function(it){return it&&it.m&&TYPES[it.m.type]});S.clOld=(d.v||1)>SHARE_VER||S.project.length<(d.i||[]).length||S.project.some(function(it){return it.m.cmode==='panel'&&!(it.m.panels||[]).length});S.pipes=d.p||[];S.selected=null;S.showDims=true;S.pname=d.n||'';
+  S.project=(d.i||[]).filter(function(it){return it&&it.m&&TYPES[it.m.type]});S.clOld=(d.v||1)>SHARE_VER||S.project.length<(d.i||[]).length||S.project.some(function(it){return it.m.cmode==='panel'&&!(it.m.panels||[]).length});S.pipes=d.p||[];S.selected=null;S.showDims=false;S.clSet=null;S.clDet=false;S.clCam='iso';A.play=false;A.target=0;A.t=0;S.pname=d.n||'';
   document.body.classList.add('cl-mode');
   ['module','room','mats','project','saved'].forEach(function(k){$('#p-'+k).hidden=true});
   $('#p-client').hidden=false;$('#cl-exit').hidden=!fromOwner;
@@ -6761,7 +6801,7 @@ function clSw(v){v=String(v||'#cccccc');if(v.charAt(1)===':'){var c=v.slice(2);r
 function clName(v){v=String(v||'').toLowerCase();var all=CLPAL.concat(CLTEX,CLSTONE,S.mats.map(function(m){return [m.name,((m.tex?m.tex+':':'')+(m.color||''))]}));var f=all.find(function(p){return (p[1]||'').toLowerCase()===v});return f?f[0]:(v.charAt(1)===':'?v.slice(2):v)}
 function clColorsHTML(own){var PK=own?(S.ocPick=S.ocPick||{}):(S.clPick=S.clPick||{}),TB=own?'ocTab':'clTab',pf=own?'o':'c';var gs=CLG.filter(function(x){return x[0]==='devor'||clItems(x[0]).length});if(!gs.length)return '';
   if(!S[TB]||!gs.some(function(x){return x[0]===S[TB]}))S[TB]=gs[0][0];var x=gs.find(function(q){return q[0]===S[TB]}),g=x[0],cur=(PK[g]||clCur(g)||'').toLowerCase();
-  var tabs='<div class="clc-tabs">'+gs.map(function(q){var cv=PK[q[0]]||clCur(q[0])||'#ccc';return '<button type="button" class="clc-tab'+(q[0]===g?' on':'')+'" data-'+pf+'ctab="'+q[0]+'"><span class="clc-chip" style="'+clSw(cv)+'"></span><span class="clc-tl"><b>'+(CLICO[q[0]]||'')+' '+esc(q[1].replace(/ fasadi$/,'').replace(/ \(.*\)$/,''))+'</b><small>'+esc(clName(cv))+'</small></span></button>'}).join('')+'</div>';
+  var tabs='<div class="clc-tabs">'+gs.map(function(q){var cv=PK[q[0]]||clCur(q[0])||'#ccc';return '<button type="button" class="clc-tab'+(q[0]===g?' on':'')+'" data-'+pf+'ctab="'+q[0]+'"><span class="clc-chip" style="'+clSw(cv)+'"></span><span class="clc-tl"><b>'+(own?(CLICO[q[0]]||'')+' ':'')+esc(q[1].replace(/ fasadi$/,'').replace(/ \(.*\)$/,''))+'</b><small>'+esc(clName(cv))+'</small></span></button>'}).join('')+'</div>';
   var ownM=S.mats.filter(function(m){return m.cat===(x[2]==='s'?'qoplama':'plita')&&m.color&&!/hdf|dvp/i.test(m.name||'')&&(x[2]!=='s'||(g==='kafel')===(m.unit==='m²'))}).map(function(m){return [String(m.name).replace(/\s*\((korpus|fasad, emal|tekstura)\)/i,''),(m.tex?m.tex+':':'')+m.color]});
   var sets=x[2]==='w'?[['Devor ranglari',[['Oq','#f6f6f3'],['Krem','#efe7d6'],['Och kulrang','#dcdcd8'],['Havorang','#dbe6ea'],['Shalfey','#dde3d3'],['Pushti','#efdcd6'],['Grafit','#4a4f55']]]]:
     x[2]==='s'?[['Tosh va marmar',CLSTONE],['Yog\'och',CLTEX.slice(0,6)],['Ustaxona materiallari',ownM]]:
@@ -6769,10 +6809,37 @@ function clColorsHTML(own){var PK=own?(S.ocPick=S.ocPick||{}):(S.clPick=S.clPick
   var seen={},body=sets.map(function(st){var ps=st[1].filter(function(p){var k=String(p[1]).toLowerCase();if(!p[1]||seen[k])return false;seen[k]=1;return true});if(!ps.length)return '';
     return '<div class="clc-set"><div class="clc-h">'+esc(st[0])+'</div><div class="clc-grid">'+ps.map(function(p){var on=String(p[1]).toLowerCase()===cur;return '<button type="button" class="clc-sw'+(on?' on':'')+'" data-'+pf+'col="'+g+'|'+esc(p[1])+'" title="'+esc(p[0])+'"><span style="'+clSw(p[1])+'"></span><small>'+esc(p[0])+'</small></button>'}).join('')+'</div></div>'}).join('');
   if(own)return '<div class="sec-h" style="margin:0 0 4px"><b>🎨 Ranglar — guruh bo\'yicha</b><button class="btn sm" type="button" data-ocreset title="Tanlangan ranglarni olib tashlab, materialdagi rangga qaytarish">Materialdagi rangga qaytarish</button></div><p class="hint" style="margin:0 0 6px">Guruhni tanlang, keyin rangni bosing. Bu faqat 3D va mijoz ko\'rinishiga ta\'sir qiladi, material va narx o\'zgarmaydi.</p>'+csHTML(true)+'<div class="clc-h">Guruh bo\'yicha rang</div>'+tabs+'<div class="clc-now">'+(CLICO[g]||'')+' <b>'+esc(x[1])+'</b>: hozir — <span class="clc-chip" style="'+clSw(cur||'#ccc')+'"></span> '+esc(clName(cur))+(x[2]!=='s'&&x[2]!=='w'?'<label class="hint" style="margin-left:auto;display:flex;gap:6px;align-items:center">Boshqa rang<input type="color" data-ocolp="'+g+'" value="'+(cur&&cur.charAt(0)==='#'?cur:'#cccccc')+'" style="width:40px;height:28px;padding:0;border:0"></label>':'')+'</div>'+body;
-  return '<div class="sec-h"><h2>🎨 Ranglarni tanlab ko\'ring</h2><button class="btn sm" data-ccreset>Asl holiga</button></div>'+
-    '<p class="hint" style="margin:0 0 8px"><b>1.</b> Nimaning rangini o\'zgartirmoqchisiz — tanlang. <b>2.</b> Pastdan rangni yoki teksturani bosing, 3D darhol o\'zgaradi.</p>'+csHTML(false)+tabs+
-    '<div class="clc-now">'+(CLICO[g]||'')+' <b>'+esc(x[1])+'</b>: hozir — <span class="clc-chip" style="'+clSw(cur||'#ccc')+'"></span> '+esc(clName(cur))+(x[2]!=='s'&&x[2]!=='w'?'<label class="hint" style="margin-left:auto;display:flex;gap:6px;align-items:center">Boshqa rang<input type="color" data-'+pf+'colp="'+g+'" value="'+(cur&&cur.charAt(0)==='#'?cur:'#cccccc')+'" style="width:40px;height:28px;padding:0;border:0"></label>':'')+'</div>'+body+
-    '<div class="btns" style="margin-top:10px"><button class="btn pri" data-ccsend>Tanlovimni ustaga yuborish (Telegram)</button></div>'}
+  return '<div class="cx-h"><h2>Rang to\'plami</h2>'+(clTouched()?'<button type="button" class="cx-link" data-ccreset>Asl holiga</button>':'')+'</div>'+csRow(false)+'<div class="cx-h"><h2>Fasad turi</h2></div>'+fstHTML(fstCabs(),'cl')+
+    '<details data-cldet'+(S.clDet?' open':'')+'><summary>Har bir qismni alohida bo\'yash</summary>'+tabs+'<div class="clc-now"><b>'+esc(x[1])+'</b>: hozir — <span class="clc-chip" style="'+clSw(cur||'#ccc')+'"></span> '+esc(clName(cur))+(x[2]!=='s'&&x[2]!=='w'?'<label class="hint" style="margin-left:auto;display:flex;gap:6px;align-items:center">Boshqa rang<input type="color" data-'+pf+'colp="'+g+'" value="'+(cur&&cur.charAt(0)==='#'?cur:'#cccccc')+'" style="width:40px;height:28px;padding:0;border:0"></label>':'')+'</div>'+body+'</details>'}
+function clTouched(){return Object.keys(S.clPick||{}).length>0||S.clFst!=null}
+/* ranglar bo'limini yangilash: yon aylantirish joyi saqlanadi */
+function clPaint(){var el=$('#cl-colors');if(!el)return;var q=['.cs-row','.clc-tabs'],p=q.map(function(k){var x=el.querySelector(k);return x?x.scrollLeft:0});el.innerHTML=clColorsHTML();q.forEach(function(k,i){var x=el.querySelector(k);if(x)x.scrollLeft=p[i]});clFacts();clBar()}
+document.addEventListener('toggle',function(e){if(e.target&&e.target.hasAttribute&&e.target.hasAttribute('data-cldet'))S.clDet=e.target.open},true);
+function clSpans(){var o={};S.project.forEach(function(it){var T=TYPES[it.m.type]||{};if(T.cls!=='cab'||T.obst)return;var q=o[it.wall]=o[it.wall]||{x0:1e9,x1:-1e9,top:0,d:0,sum:0};q.x0=Math.min(q.x0,it.x);q.x1=Math.max(q.x1,it.x+it.m.W);q.top=Math.max(q.top,effElev(it.m)+it.m.H);q.d=Math.max(q.d,(it.off||0)+it.m.D);q.sum+=it.m.W});return o}
+function clWalls(){var o=clSpans();return ['A','B','C','D'].filter(function(w){return o[w]&&o[w].x1-o[w].x0>250})}
+function clMain(){var o=clSpans(),L=clWalls();return L.slice().sort(function(a,b){return o[b].sum-o[a].sum})[0]||'A'}
+function clFacts(){var el=$('#cx-facts');if(!el)return;var o=clSpans(),W=clWalls(),m=function(v){return (Math.round(v/10)/100).toFixed(2).replace('.',',').replace(/,?0+$/,'')},r=[],row=function(t,v,c){r.push('<div><dt>'+t+'</dt><dd>'+(c?'<i style="'+clSw(c)+'"></i>':'')+esc(v)+'</dd></div>')},col=function(g,t){var c=(S.clPick||{})[g]||clCur(g);if(!c)return;var n=clName(c);row(t,/^#/.test(n)?'Maxsus rang':n.replace(/\s*\(.*\)$/,''),c)};
+  if(W.length){row('Uzunligi',W.map(function(w){return m(o[w].x1-o[w].x0)}).join(' + ')+' m');row('Balandligi',m(Math.max.apply(null,W.map(function(w){return o[w].top})))+' m')}
+  row('Fasad turi',fstCur(fstCabs())==null?'Aralash':fstName(fstCur(fstCabs())));col('pastki','Pastki fasad');col('yuqori','Yuqori fasad');col('stol','Stoleshnitsa');el.innerHTML=r.join('')}
+/* mijoz kamerasi: butun oshxona ekranga sig'adi */
+var CLN={A:0,B:-Math.PI/2,C:Math.PI,D:Math.PI/2};
+function clCamHTML(){var W=clWalls(),L=W.length>1?W.map(function(w,i){return ['w'+w,(i+1)+'-devor']}).concat([['iso','Umumiy'],['top','Tepadan']]):[['iso','Burchak'],['front','Old'],['top','Tepadan']];return L.map(function(q){return '<button type="button" data-clcam="'+q[0]+'"'+(S.clCam===q[0]?' class="on" aria-pressed="true"':' aria-pressed="false"')+'>'+q[1]+'</button>'}).join('')}
+function clCamGo(c){var V=CV;if(!V||!V.ok)return;S.clCam=c;var R=S.room,s=0.001,o=clSpans(),W=clWalls(),w=/^w/.test(c)?c.charAt(1):clMain(),q=o[w]||{x0:0,x1:R.W,top:2200,d:600},N=['A','B','C','D'],k=N.indexOf(w),nx=N[(k+1)%4],pv=N[(k+3)%4],hn=W.indexOf(nx)>=0,hp=W.indexOf(pv)>=0,asp=V.cam.aspect||1,tv=Math.tan(16*Math.PI/180),az=CLN[w],sp=q.x1-q.x0,mid=(q.x0+q.x1)/2,ds=q.d*0.5,el=0.2,dl=0,w2=sp,h2=q.top;
+  if(c==='top'){var a=wallPos(R,w,mid,R.L/2);V.target.set(0,0,0);V.az=az;V.el=1.5;V.dist=Math.max((w==='A'||w==='C'?R.W:R.L)/2/(tv*asp),(w==='A'||w==='C'?R.L:R.W)/2/tv)*s*1.15+q.top*s;V.dirty=true;clCamUI();return}
+  if(c==='front'){el=0.05}else{dl=hn&&!hp?-0.5:hp&&!hn?0.5:hn&&hp?0:(c==='iso'?0.42:0.25);if(c==='iso')el=0.24;var os=Math.max(hn?o[nx].x1-o[nx].x0:0,hp?o[pv].x1-o[pv].x0:0);w2=sp*Math.cos(dl)+Math.max(q.d,os)*Math.sin(Math.abs(dl));if(os)ds=Math.max(ds,os*0.35)}
+  var P=wallPos(R,w,mid,ds);V.target.set((P[0]-R.W/2)*s,q.top*0.48*s,(P[1]-R.L/2)*s);V.az=az+dl;V.el=el;V.dist=Math.max(w2/2/(tv*asp)*1.1,h2/2/tv*1.36)*s+ds*s+0.25;V.dist=Math.max(V.min,Math.min(V.max,V.dist));V.dirty=true;clCamUI()}
+function clCamUI(){var e=$('#cx-cams');if(e)e.innerHTML=clCamHTML()}
+/* ko'rinishni to'sib turgan orqadagi shkaflar yashiriladi (ikki qatorli oshxona) */
+function clHide(V){var c=V.cam.position,t=V.target,dx=c.x-t.x,dz=c.z-t.z,L=Math.sqrt(dx*dx+dz*dz)||1,top=V.el>1.1,N={A:[0,1],B:[-1,0],C:[0,-1],D:[1,0]};S.project.forEach(function(it){var g=V.gby&&V.gby[it.id];if(!g)return;var n=N[it.wall];g.visible=top||!n||(dx*n[0]+dz*n[1])/L>-0.55})}
+function clBar(){var el=$('#cx-bar');if(!el)return;var ad=S.clAd||{},ph=String(ad.ph!=null?ad.ph:AD_P||'').replace(/[^\d+]/g,''),nm=S.pname||'Loyiha',url=location.href,tg=function(t){return 'https://t.me/share/url?url='+encodeURIComponent(url)+'&text='+encodeURIComponent(t)};
+  el.innerHTML=(ph?'<a href="tel:'+esc(ph)+'">Qo\'ng\'iroq</a>':'')+'<a target="_blank" rel="noopener" href="'+tg('Assalomu alaykum! «'+nm+'» loyihasi bo\'yicha savolim bor: ')+'">Savol</a>'+(clTouched()?'<button type="button" class="main" data-ccsend>Tanlovimni yuborish</button>':'<a class="main" target="_blank" rel="noopener" href="'+tg('Assalomu alaykum! «'+nm+'» loyihasini ko\'rib chiqdim — roziman, buyurtma beraman.')+'">Roziman</a>')}
+function clFoot(){var ad=S.clAd||{},t=ad.t!=null?ad.t:AD_T,ph=ad.ph!=null?ad.ph:AD_P;return (t?'<b>'+esc(t)+'</b>':'')+(ph?'<a href="tel:'+esc(String(ph).replace(/[^\d+]/g,''))+'">'+esc(ph)+'</a>':'')+'<p>Pastdagi tugmalar Telegramni ochadi, loyiha havolasi xabarga o\'zi qo\'shiladi. Ekrandagi rang asl namunadan biroz farq qilishi mumkin.</p>'}
+var CLA=0;
+function clDoorsReset(){var b=$('#cx-doors'),d=$('#cx-dims');if(b){b.classList.remove('on');b.textContent='Eshiklarni ochish';b.setAttribute('aria-pressed','false')}if(d){d.classList.remove('on');d.setAttribute('aria-pressed','false')}}
+function clDoors(open){cancelAnimationFrame(CLA);var b=$('#cx-doors'),f=A.t,t0=null,to=open?1:0;b.classList.toggle('on',open);b.setAttribute('aria-pressed',String(open));b.textContent=open?'Eshiklarni yopish':'Eshiklarni ochish';A.play=false;A.target=to;A.hold=0;if(window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches){A.t=to;applyAnim(CV);return}
+  (function st(n){if(t0==null)t0=n||performance.now();var u=Math.min(1,((n||performance.now())-t0)/2600);A.t=f+(to-f)*u;applyAnim(CV);if(u<1)CLA=requestAnimationFrame(st)})()}
+document.addEventListener('click',function(e){var t=e.target.closest&&e.target.closest('[data-clcam],#cx-doors,#cx-dims');if(!t)return;if(t.dataset.clcam){clCamGo(t.dataset.clcam);return}
+  if(t.id==='cx-doors'){clDoors(!t.classList.contains('on'));return}S.showDims=!S.showDims;t.classList.toggle('on',S.showDims);t.setAttribute('aria-pressed',String(S.showDims));rebuildClient(false)});
 function ocApply(g,col){kpSnap();S.ocPick=S.ocPick||{};S.ocPick[g]=col;if(g==='devor'){S.room.wallC=col}else{var k=CLG.find(function(x){return x[0]===g})[2];clItems(g).forEach(function(it){if(k==='f')fcPut(it,null,col);else if(k==='b')it.m.cfB=col;else it.m.cfS=col;if(S.editing===it.id&&S.cur){if(k==='f')S.cur.cfF=col;else if(k==='b')S.cur.cfB=col;else S.cur.cfS=col}})}
   save();ocRefresh()}
 function ocRefresh(){try{DZRC={};DZ.sig3=null}catch(_e){}try{if(DZ.open)dzRender()}catch(_e){}try{rebuildRoom(false)}catch(_e){}document.querySelectorAll('.oc-colors').forEach(function(el){el.innerHTML=clColorsHTML(true)})}
@@ -6780,19 +6847,19 @@ document.addEventListener('click',function(e){var t=e.target;if(!t.closest)retur
   var b=t.closest('[data-ocol]');if(b){var pr=b.getAttribute('data-ocol').split('|');ocApply(pr[0],pr[1]);toast('Rang qo\'yildi: '+clName(pr[1]));return}
   if(t.closest('[data-ocreset]')){kpSnap();S.project.forEach(function(it){fcPut(it,null,null);delete it.m.cfB;delete it.m.cfS});if(S.cur){delete S.cur.cfF;delete S.cur.cfB;delete S.cur.cfS}S.ocPick={};save();ocRefresh();toast('Ranglar materialdagi holiga qaytdi')}});
 document.addEventListener('change',function(e){var t=e.target;if(t&&t.getAttribute&&t.getAttribute('data-ocolp')){ocApply(t.getAttribute('data-ocolp'),t.value)}});
-function clApply(g,col){S.clPick=S.clPick||{};S.clPick[g]=col;if(g==='devor'){S.room.wallC=col}else{var k=CLG.find(function(x){return x[0]===g})[2];clItems(g).forEach(function(it){if(k==='f')it.m.cfF=col;else if(k==='b')it.m.cfB=col;else it.m.cfS=col})}
-  $('#cl-colors').innerHTML=clColorsHTML();rebuildClient(false)}
+function clApply(g,col){S.clSet=null;S.clPick=S.clPick||{};S.clPick[g]=col;if(g==='devor'){S.room.wallC=col}else{var k=CLG.find(function(x){return x[0]===g})[2];clItems(g).forEach(function(it){if(k==='f')it.m.cfF=col;else if(k==='b')it.m.cfB=col;else it.m.cfS=col})}
+  clPaint();rebuildClient(false)}
 var AD_T='Ishonchingizni oqlashga harakat qilamiz!',AD_P='+998 93 208 88 88';
 function adHTML(ad){ad=ad||{};var t=ad.t!=null?ad.t:AD_T,ph=ad.ph!=null?ad.ph:AD_P;if(!t&&!ph)return '';var tel=String(ph||'').replace(/[^\d+]/g,'');return (t?'<b>'+esc(t)+'</b>':'')+(ph?'<a href="tel:'+esc(tel)+'">📞 '+esc(ph)+'</a>':'')}
 (function(){var at=document.getElementById('pj-adt'),ap=document.getElementById('pj-adp');if(!at||!ap)return;var fill=function(){at.value=S.set.adT!=null?S.set.adT:AD_T;ap.value=S.set.adP!=null?S.set.adP:AD_P};fill();
   [at,ap].forEach(function(el){el.addEventListener('change',function(){S.set.adT=at.value.trim();S.set.adP=ap.value.trim();save();toast('Reklama yozuvi saqlandi — yangi havola olsangiz mijozda ko\'rinadi')})});
   document.addEventListener('click',function(e){if(e.target&&e.target.id==='pj-share')setTimeout(fill,50)})})();
 function renderClient(fit){
-  try{$('#cl-ad').innerHTML=adHTML(S.clAd)+clActHTML()}catch(_e){}
+  try{$('#cl-ad').innerHTML=clFoot()}catch(_e){}
   try{var ow=$('#cl-old');if(ow)ow.hidden=!S.clOld}catch(_e){}
   var R=S.room,sel=S.project.find(function(x){return x.id===S.selected});
   $('#cl-title').textContent=S.pname||'Loyiha';
-  $('#cl-sub').textContent='Xona '+R.W+' × '+R.L+' × '+R.H+' mm · '+S.project.length+' ta blok. 3D ko\'rinishni barmoq bilan aylantiring, ikki barmoq bilan yaqinlashtiring.';
+  $('#cl-sub').textContent='Aylantirib ko\'ring, rang tanlang va yoqqanini ustaga yuboring.';
   $('#cplan').innerHTML=planSVG();
   $('#ccap').textContent=sel?sel.m.name+': '+sel.m.W+' × '+sel.m.H+' × '+sel.m.D+' mm':R.W+' × '+R.L+' × '+R.H+' mm';
   var h='<table class="tbl"><thead><tr><th>Nomi</th><th>Turi</th><th>Devor</th><th class="n">Eni × bo\'yi × ch., mm</th></tr></thead><tbody>';
@@ -6802,16 +6869,16 @@ function renderClient(fit){
   S.mats.forEach(function(x){mh+='<tr><td><span class="swatch" style="background:'+esc(x.color||'#ccc')+'"></span>'+esc(x.name)+'</td><td class="n">'+(x.th!=null?x.th:'')+'</td><td class="n">'+(x.L&&x.W?x.L+'×'+x.W:'')+'</td></tr>'});
   $('#cmats').innerHTML=mh+'</tbody></table>';
   if(!S.clBak){S.clBak={wallC:S.room.wallC,its:S.project.map(function(it){return [it.m.cfF,it.m.cfB,it.m.cfS,it.m.fst,JSON.stringify((it.m.panels||[]).map(function(p){return [p.cf,p.fst]})),it.m.cfP]})}}
-  $('#cl-colors').innerHTML=clColorsHTML();
-  rebuildClient(!!fit);
+  clPaint();
+  rebuildClient(!!fit);if(fit){try{setHQ(CV);hqLight(CV);clCamGo('iso');setTimeout(function(){if(S.clCam==='iso')clCamGo('iso')},350)}catch(_e){}clDoorsReset()}
   if(!CV||!CV.ok){try{$('#cplan').parentNode.style.display='';$('#cblocks').parentNode.style.display='';$('#cl-colors').style.display='none'}catch(e){}}
 }
 $('#cl-exit').addEventListener('click',exitClient);
 $('#p-client').addEventListener('input',function(e){var el=e.target;if(el.dataset&&el.dataset.ccolp){clApply(el.dataset.ccolp,el.value)}});
 $('#p-client').addEventListener('click',function(e){
-  var tb=e.target.closest('[data-cctab]');if(tb){S.clTab=tb.dataset.cctab;$('#cl-colors').innerHTML=clColorsHTML();return}
+  var tb=e.target.closest('[data-cctab]');if(tb){S.clTab=tb.dataset.cctab;clPaint();return}
   var cb=e.target.closest('[data-ccol]');if(cb){var pr=cb.dataset.ccol.split('|');clApply(pr[0],pr[1]);return}
-  if(e.target.closest('[data-ccreset]')){var bk=S.clBak;if(bk){S.room.wallC=bk.wallC;S.project.forEach(function(it,i){var o=bk.its[i]||[];it.m.cfF=o[0];it.m.cfB=o[1];it.m.cfS=o[2];it.m.fst=o[3];it.m.cfP=o[5];var pc=JSON.parse(o[4]||'[]');(it.m.panels||[]).forEach(function(p,k){var v=pc[k]||[];if(v[0])p.cf=v[0];else delete p.cf;if(v[1]!=null)p.fst=v[1];else delete p.fst})})}S.clPick={};S.clFst=null;$('#cl-colors').innerHTML=clColorsHTML();rebuildClient(false);return}
+  if(e.target.closest('[data-ccreset]')){var bk=S.clBak;if(bk){S.room.wallC=bk.wallC;S.project.forEach(function(it,i){var o=bk.its[i]||[];it.m.cfF=o[0];it.m.cfB=o[1];it.m.cfS=o[2];it.m.fst=o[3];it.m.cfP=o[5];var pc=JSON.parse(o[4]||'[]');(it.m.panels||[]).forEach(function(p,k){var v=pc[k]||[];if(v[0])p.cf=v[0];else delete p.cf;if(v[1]!=null)p.fst=v[1];else delete p.fst})})}S.clPick={};S.clFst=null;S.clSet=null;clPaint();rebuildClient(false);return}
   if(e.target.closest('[data-ccsend]')){var pk=S.clPick||{},ln=CLG.filter(function(x){return pk[x[0]]}).map(function(x){var c=pk[x[0]],nm=clName(c);return '• '+x[1]+': '+nm+(nm.toLowerCase()!==String(c).toLowerCase()?' ('+String(c).replace(/^[wm]:/,'')+')':'')});
     if(S.clFst!=null)ln.push('• Fasad turi: '+fstName(S.clFst));if(!ln.length){alert('Avval rang tanlang');return}var txt=(S.pname||'Oshxona loyihasi')+' — tanlagan ranglarim:\n'+ln.join('\n');var u='https://t.me/share/url?url='+encodeURIComponent(location.href.split('#')[0])+'&text='+encodeURIComponent(txt);try{window.open(u,'_blank')}catch(_e){location.href=u}return}
   var b=e.target.closest('button[data-ccam]');
@@ -6830,7 +6897,7 @@ function refreshAll(){
 }
 $$('.vm').forEach(function(el){el.innerHTML=vmHTML()});
 CV=makeViewer($('#cview'),false);
-CV.onPick=function(id){S.selected=S.selected===id?null:id;renderClient(false)};
+CV.onPick=null;
 if(isClient){
   document.body.classList.add('cl-mode');setState('');
   decodeShare(CH).then(function(d){
